@@ -36,3 +36,7 @@
     transform: rotate(360deg);
   }
 }
+.tarjeta button {
+  margin-right: 6px;
+}
+
